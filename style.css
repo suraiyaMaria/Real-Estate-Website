@@ -1,0 +1,376 @@
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.navbar .nav-link{
+    transition:.3s;
+}
+
+.navbar .nav-link:hover{
+    color:#ffc107;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero-img{
+    max-width:100%;
+    animation: float 4s ease-in-out infinite;
+}
+
+.form-control::placeholder{
+    color:#ddd;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+.card{
+    transition:.4s;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#ffc107 !important;
+
+}
+
+.card img{
+
+    height:240px;
+
+    object-fit:cover;
+
+}
+
+.bg-black{
+    background:#111827;
+}
+
+.card i{
+    transition:.4s;
+}
+
+.card:hover i{
+    transform:scale(1.2);
+}
+
+.rounded-circle{
+    object-fit: cover;
+}
+
+.card a{
+    transition:.3s;
+}
+
+.card a:hover{
+    transform: scale(1.1);
+}
+
+.accordion-button:not(.collapsed){
+    background:#ffc107;
+    color:#000;
+}
+
+.accordion-button:focus{
+    box-shadow:none;
+}
+
+.accordion-button::after{
+    filter:invert(1);
+}
+
+.form-control::placeholder,
+textarea::placeholder{
+
+    color:#bdbdbd;
+
+}
+
+footer a:hover{
+
+    color:#ffc107 !important;
+
+}
+.navbar .nav-link.active{
+
+    color:#ffc107 !important;
+
+}
+.hero-property{
+
+    height:420px;
+
+    object-fit:cover;
+
+}
+
+.breadcrumb-item+.breadcrumb-item::before{
+
+    color:white;
+
+}
+
+.property-img{
+
+    height:250px;
+
+    object-fit:cover;
+
+}
+
+.property-img{
+
+    transition:.4s;
+
+}
+
+.card:hover .property-img{
+
+    transform:scale(1.05);
+
+}
+
+.navbar .nav-link.active{
+
+    color:#ffc107 !important;
+
+}
+
+.agent-banner{
+
+    height:350px;
+
+    object-fit:cover;
+
+}
+
+.agent-img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+}
+
+.card{
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+footer a{
+
+    transition:.3s;
+
+}
+
+footer a:hover{
+
+    color:#ffc107 !important;
+
+}
+.form-control::placeholder{
+
+    color:#ddd;
+
+}
+
+/*==============================
+      GOOGLE FONT
+==============================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+body{
+
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(135deg,#0b1120,#111827,#1e293b);
+
+    color:#fff;
+
+}
+
+/*==============================
+        NAVBAR
+==============================*/
+
+.navbar{
+
+    background:#0f172a !important;
+
+}
+
+.nav-link{
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#ffc107 !important;
+
+}
+
+/*==============================
+        HERO IMAGE
+==============================*/
+
+.hero img,
+.property-banner,
+.agent-banner{
+
+    height:420px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}
+
+/*==============================
+          CARD
+==============================*/
+
+.card{
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(8px);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 25px rgba(255,193,7,.25);
+
+}
+
+/*==============================
+        PROPERTY IMAGE
+==============================*/
+
+.property-img{
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+/*==============================
+         AGENT IMAGE
+==============================*/
+
+.agent-img{
+
+    width:130px;
+
+    height:130px;
+
+    object-fit:cover;
+
+}
+
+/*==============================
+        BUTTON
+==============================*/
+
+.btn-warning{
+
+    background:linear-gradient(45deg,#FFC107,#ff9800);
+
+    border:none;
+
+    color:#000;
+
+    font-weight:600;
+
+}
+
+.btn-warning:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*==============================
+      FORM
+==============================*/
+
+.form-control,
+.form-select{
+
+    background:#1f2937;
+
+    color:#fff;
+
+    border:none;
+
+}
+
+.form-control::placeholder{
+
+    color:#bbb;
+
+}
+
+/*==============================
+        FOOTER
+==============================*/
+
+footer{
+
+    background:#0f172a;
+
+}
+
+footer a{
+
+    transition:.3s;
+
+}
+
+footer a:hover{
+
+    color:#ffc107 !important;
+
+}
+
+/*==============================
+      SMOOTH SCROLL
+==============================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
